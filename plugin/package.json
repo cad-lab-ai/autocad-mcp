@@ -1,0 +1,35 @@
+{
+  "name": "bb-plugin-cad-lab-autocad",
+  "version": "0.1.0",
+  "engines": {
+    "bb": ">=0.0",
+    "bbPluginSdk": ">=0.6.86"
+  },
+  "bb": {
+    "name": "AutoCAD",
+    "description": "Работа агента в открытом чертеже AutoCAD 2025 и 2026: чтение, правка с отменой, проверка и выпуск PDF. На 2021–2024 работа не гарантируется.",
+    "branding": {
+      "icon": "DrawingCompass"
+    },
+    "server": "./dist/server.js",
+    "host": "./dist/host.js",
+    "skills": [
+      "skills"
+    ]
+  },
+  "description": "CADLab MCP connector for AutoCAD on the Windows execution host.",
+  "keywords": [
+    "bb-plugin"
+  ],
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.26.0",
+    "zod": "^4.3.6"
+  },
+  "license": "SEE LICENSE IN LICENSE",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cad-lab-ai/autocad-mcp.git",
+    "directory": "plugin"
+  }
+}
