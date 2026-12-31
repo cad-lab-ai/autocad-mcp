@@ -2,6 +2,28 @@
 
 MCP-сервер для AutoCAD 2025 и 2026; на 2021–2024 работа [не гарантируется](#версии-autocad). Подключает Claude, Codex, Cursor и другие приложения с поддержкой MCP к **чертежу, который открыт у вас в AutoCAD**. Агент читает его, правит, проверяет свою правку и выпускает PDF.
 
+## Балочная клетка в AutoCAD
+
+Как агент строит стальную рабочую площадку 30 × 12 м. Сначала он размечает оси и расставляет опоры, затем добавляет колонны, связи, балки и настил. В ролике крупным планом показаны болтовые соединения, а в конце — 11 листов КМ и облёт готовой модели.
+
+<table>
+  <tr>
+    <td width="34%" align="center">
+      <a href="https://github.com/cad-lab-ai/autocad-mcp/raw/main/media/steel-platform-steps.mp4"><img src="https://raw.githubusercontent.com/cad-lab-ai/autocad-mcp/main/media/steel-platform.gif" alt="Ускоренный показ построения площадки в AutoCAD"></a><br>
+      <a href="https://github.com/cad-lab-ai/autocad-mcp/raw/main/media/steel-platform-steps.mp4">▶ Видео с пояснениями</a>
+    </td>
+    <td width="66%" align="center">
+      <a href="https://raw.githubusercontent.com/cad-lab-ai/autocad-mcp/main/media/steel-frame.png"><img src="https://raw.githubusercontent.com/cad-lab-ai/autocad-mcp/main/media/steel-frame.png" alt="Каркас площадки до укладки листов настила"></a><br>
+      Каркас до укладки настила
+    </td>
+  </tr>
+</table>
+
+- [С пояснениями к 12 этапам](https://github.com/cad-lab-ai/autocad-mcp/raw/main/media/steel-platform-steps.mp4) · [Без пояснений](https://github.com/cad-lab-ai/autocad-mcp/raw/main/media/steel-platform.mp4) — два ролика по 64 секунды, MP4, 1080 × 1920, без звука.
+- [Скачать 3D-модель площадки](https://github.com/cad-lab-ai/autocad-mcp/raw/main/media/steel-platform.dwg) — DWG, 4,5 МБ, 4 465 тел на девяти слоях. Чтобы рассмотреть каркас, отключите слой «Настил».
+
+Построение повторено по шагам в AutoCAD 2025 по чертежам учебного проекта. Модель служит для демонстрации. Крепёж показан условно, без резьбы и вычитания отверстий в пластинах. Последовательность в ролике не задаёт порядок монтажа на стройке.
+
 ## Что можно попросить
 
 - «Что в этом чертеже: листы, слои, внешние ссылки?»
