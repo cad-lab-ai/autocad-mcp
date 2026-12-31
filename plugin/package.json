@@ -1,6 +1,6 @@
 {
   "name": "bb-plugin-cad-lab-autocad",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "engines": {
     "bb": ">=0.0",
     "bbPluginSdk": ">=0.6.86"
